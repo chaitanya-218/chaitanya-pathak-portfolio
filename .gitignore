@@ -1,0 +1,5 @@
+# Private notes and old drafts: never publish
+portfolio-data/
+_v1-casefile/
+.claude/
+.DS_Store
